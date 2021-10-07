@@ -22,3 +22,13 @@ Only 1 person can accept your rescue request - Once this happens you will be eac
 
 **Are you an org that has a medical branch?!**
 **!subscribe medical** - this will put you on the list to receive rescue request. FYI, this is a round robin, each org will have two minutes to respond, if no one from your org responds the request will be delete from your server and given to the next. 
+
+##Want to support the project?
+
+**Paypal**
+
+[![Paypal](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?business=M4V7ZXDYEE59L&no_recurring=0&currency_code=USD)
+
+**Venmo**
+
+[![Imgur](https://img.shields.io/badge/Donate-VenmoQR-orange.svg)](https://i.imgur.com/1K00k00.png)
