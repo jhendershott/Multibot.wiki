@@ -1,4 +1,3 @@
-### Bank
 The following command is related to all things bank. In MULTICORP we have an SC mule account that acts as the bank, we transfer credits and merits to that account which is accessible by all of the admin ranks within the org. You may choose to go this route, or some other but this can be a useful tool to keep track of your transactions
 
 **!bank balance** - displays your bank balance of credits and merits. It will also display the top contributors for each type
