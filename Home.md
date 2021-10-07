@@ -8,8 +8,7 @@ Multibot is owned and operated by the Star Citizen Org **MULTICORP**. An active 
 * [Dispatch/Work Orders](https://github.com/jhendershott/Multibot/wiki/Dispatch-and-Work-Orders)
 * [Fleet Requests](https://github.com/jhendershott/Multibot/wiki/Fleet)
 
-If you want to see a walk through of the commands use
-**!multibot-help ** 
+If you want to see a walk through of the commands use **!multibot-help** 
 - this will walk you through the commands you're looking for. You can also see details below
 
 ## New Functionality
