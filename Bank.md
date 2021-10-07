@@ -3,7 +3,7 @@ The following command is related to all things bank. In MULTICORP we have an SC 
 
 **!bank balance** - displays your bank balance of credits and merits. It will also display the top contributors for each type
 
-*!bank deposit** - Prompts you to deposit credits and merits
+**!bank deposit** - Prompts you to deposit credits and merits
 
 > You can also use 
 
