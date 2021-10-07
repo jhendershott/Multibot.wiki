@@ -54,4 +54,10 @@ This functionality is growing and will come in real handy as gameplay continues 
 ![Imgur](https://i.imgur.com/lp92Owu.png)
 
 ### Fleet
-This command may be more usable when true org gameplay 
+Information is 'to be added' but is available in !multibot-help
+
+### Loans 
+Information is 'to be added' but is available in !multibot-help
+
+## New Functionality
+### Rescue - new in 3.15 - information to be added
