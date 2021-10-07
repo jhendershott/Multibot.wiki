@@ -1,3 +1,4 @@
+# Your one stop shop Star Citizen Org Discord Bot
 # What is Multibot
 Multibot is owned and operated by the Star Citizen Org **MULTICORP**. An active multifaceted organization that saw a need to manage and organize different parts of the day to day operations of running an organization such as: Banks, Dispatches/Work orders etc.
 
