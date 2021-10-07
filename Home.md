@@ -65,7 +65,7 @@ As your orgnization grows the need to purchase ships for the fleet grows as well
 
 **!fleet complete** Marks a given fleet request as complete and removes it from the view 
 
-[Imgur](https://i.imgur.com/HqxerwM.png)
+![Imgur](https://i.imgur.com/HqxerwM.png)
 *In the embed an image from only one of the ships you're requesting will be displayed*
 
 ###Loans
@@ -79,14 +79,15 @@ While the org is growing, your bank account is swelling and your corporate fleet
 
 **!loan view** will display an embed of your outstanding loans. These may be loans awaiting funding or loans that have been funded and waiting for payment
 
-[Imgur](https://i.imgur.com/SdLXY9P.png)
+![Imgur](https://i.imgur.com/SdLXY9P.png)
 
 **!loan pay** Once you've earned those sweet sweet credits, it's time to pay up sucka! **make sure your loan funder is online** The prompts will ask you how much you want to repay then ask the loan funder to confirm they have received payment: confirm, or yes. Once you are done it will clean up the messages and display the remaining balance 
-[Imgur](https://i.imgur.com/qEo7AY6.png)
+
+![Imgur](https://i.imgur.com/qEo7AY6.png)
 
 **!loan complete** Once you have repaid your loan and are now destitute again you can complete the loan. This will clear up the transactions and you are now free and clear...to make another loan most likely. It's a dog eat dog world out there.
 
-[Imgur](https://i.imgur.com/x6HY2xj.png)
+![Imgur](https://i.imgur.com/x6HY2xj.png)
 
 ## New Functionality
 ###Rescue - new in 3.15** 
