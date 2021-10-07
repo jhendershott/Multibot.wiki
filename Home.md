@@ -3,7 +3,7 @@
 Multibot is owned and operated by the Star Citizen Org **MULTICORP**. An active multifaceted organization that saw a need to manage and organize different parts of the day to day operations of running an organization such as: Banks, Dispatches/Work orders etc.
 
 ## Primary Functions
-* Bank
+* [Bank](https://github.com/jhendershott/Multibot/wiki/Bank)
 * Loans
 * Work Orders
 * Fleet Requests
