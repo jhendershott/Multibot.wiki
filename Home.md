@@ -2,6 +2,9 @@
 # What is Multibot
 Multibot is owned and operated by the Star Citizen Org **MULTICORP**. An active multifaceted organization that saw a need to manage and organize different parts of the day to day operations of running an organization such as: Banks, Dispatches/Work orders etc.
 
+Invite multibot to your server
+[![INVITE](https://img.shields.io/badge/INVITE-Multibot-blue)](https://discord.com/api/oauth2/authorize?client_id=693870737911447612&permissions=395606883409&scope=bot)
+
 ## Primary Functions
 * [Setup - start here](https://github.com/jhendershott/Multibot/wiki/Setup)
 * [Bank](https://github.com/jhendershott/Multibot/wiki/Bank)
