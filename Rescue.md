@@ -13,8 +13,10 @@ Only 1 person can accept your rescue request - Once this happens you will be eac
 
 ### Prerequisites
 At this point the following are required:
-Channel named medical-assistance (case-sensitive)
-Role named Patient (case-sensitive)
+
+**Channel named medical-assistance (case-sensitive)**
+
+**Role named Patient (case-sensitive)**
 
 ### How Subscription Works 
 Once someone requests a rescue, the bot will cycle through subscribed orgs. 
