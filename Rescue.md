@@ -29,5 +29,7 @@ Then the following steps will occur.
 * A Dm will be create with the rescuer with the relevant info (handle, discord name, remaining time, location, etc)
 * A Dm will be created with the requestor - with the rescuers discord name and the org.
 * The requestor will also be asked if they want to temporarily join the rescuing org. 
+
 *> IF yes - an invite will be sent to the requestor and when they enter they will be given the Patient role
+
 *> Else - no invite will be sent and the rescuer will need to dm them, and add them in rsi and join their session
