@@ -20,7 +20,7 @@ Role named Patient (case-sensitive)
 Once someone requests a rescue, the bot will cycle through subscribed orgs. 
 In your medical-assistance channel Multibot will the following message and it will remain there for 5 minutes
 
-[Imgur](https://i.imgur.com/pqW4b0e.png)
+![Imgur](https://i.imgur.com/pqW4b0e.png)
 
 If someone is available to take the dispatch they will hit the flashing light emoji.
 
