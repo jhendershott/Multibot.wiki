@@ -18,7 +18,7 @@ If you want to see a walk through of the commands use **!multibot-help**
 
 ## New Functionality
 ###Rescue - new in 3.15** 
-New in patch 3.15 is the downed state where you will lose physicalized inventory if you give up, or your time runs out and you will respawn at a hospital. Don't worry we've got you covered with **Rescue dispathes**!
+New in patch 3.15 is the downed state where you will lose physicalized inventory if you give up, or your time runs out and you will respawn at a hospital. Don't worry we've got you covered with **Rescue dispatches**!
 
 **!rescue** - once you are in a downed state and no one from your org can come get you, and everyone is too busy trolling in global chat to answer you? Well there have been players living for this very moment! Head to you discord and run this command. You will be prompted for your RSI handle, your location and any other pertinent information. Then your request will be put out to subscribed medical organizations. 
 
